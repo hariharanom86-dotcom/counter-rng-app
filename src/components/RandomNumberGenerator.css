@@ -1,0 +1,41 @@
+.rng {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.rng__display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 9rem;
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  background-color: #f0fdfa;
+  border: 1px dashed #99f6e4;
+  text-align: center;
+}
+
+.rng__value {
+  font-size: clamp(3.5rem, 10vw, 5rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-teal-dark);
+  font-variant-numeric: tabular-nums;
+}
+
+.rng__placeholder {
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+@media (max-width: 480px) {
+  .rng__display {
+    min-height: 7.5rem;
+  }
+
+  .rng__value {
+    font-size: 3.75rem;
+  }
+}

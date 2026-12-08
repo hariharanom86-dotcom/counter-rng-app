@@ -1,0 +1,44 @@
+.counter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: center;
+}
+
+.counter__value {
+  font-size: clamp(3.5rem, 10vw, 5rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-indigo);
+  font-variant-numeric: tabular-nums;
+  min-width: 2ch;
+}
+
+.counter__message {
+  min-height: 1.5rem;
+  padding: 0.25rem 0.9rem;
+  border-radius: 999px;
+  background-color: #fef3c7;
+  color: #92400e;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.counter__controls {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 480px) {
+  .counter__controls {
+    grid-template-columns: 1fr;
+  }
+
+  .counter__value {
+    font-size: 4rem;
+  }
+}
